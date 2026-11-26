@@ -704,7 +704,7 @@ const PARTS = [
       }
     ] },
   { key: 'p4', no: 4, hue: 32, title: 'Codex 實作案例', en: 'Case Studies',
-    desc: '從 MCP 操控 Blender、用 Godot 做遊戲、拆解訂餐系統的 Cloudflare 架構、串接 ElevenLabs 讓程式配音、用 Firebase 做即時計分系統、三個建模案例到批改作業的完整紀錄，再看以 Codex 完成的上線作品。',
+    desc: '從 MCP 操控 Blender、用 Godot 做遊戲、拆解訂餐系統的 Cloudflare 架構、串接 ElevenLabs 讓程式配音、用 Firebase 做即時計分系統、用 Apps Script 和試算表做報名系統、三個建模案例到批改作業的完整紀錄，再看以 Codex 完成的上線作品。',
     items: [
       {
         id: 'codex-blender', repo: 'codex-blender', icon: 'cube', kind: '教學動畫', title: 'Codex × Blender', subtitle: '用一句話操控 3D 軟體', duration: 420,
@@ -741,6 +741,19 @@ const PARTS = [
         chapters: [[0,'按一下，全場同步'],[22,'這份作業要做什麼'],[71,'系統架構：一分的旅程'],[150,'Realtime Database：一棵會通知的樹'],[192,'Authentication：登入'],[222,'安全性規則：誰能讀、誰能寫'],[265,'免費額度'],[302,'A-1 建資料夾、開 Codex'],[337,'A-2 建立 Firebase 專案'],[386,'A-3 建立 Realtime Database'],[434,'A-4 開啟登入、建立計分員'],[475,'A-5 取得 firebaseConfig'],[526,'B-1 提示詞 ①'],[556,'B-2 看測試頁'],[594,'B-3 自己出一題'],[632,'C-1 提示詞 ②'],[664,'C-2 貼上 firebaseConfig'],[689,'C-3 發布安全性規則'],[738,'C-4 兩個視窗一起測'],[791,'C-5 打完比賽'],[822,'D-1 連結 GitHub'],[842,'D-2 提示詞 ③ 部署'],[880,'D-3 用手機當觀眾'],[925,'出錯時：PERMISSION_DENIED'],[961,'繳交與檢查']]
       },
       {
+        id: 'signup-arch', url: 'https://claude.ai/artifact/CFrXrLVscCb4e5Abo7dgKK', icon: 'form', kind: '教學動畫', title: '報名系統的架構與技術', subtitle: '一封報名信的旅程：Apps Script × 試算表', duration: 954,
+        feature: true, topics: ['三層架構','一筆報名的 12 個步驟','Apps Script 起源與用途','doGet／doPost 與部署','試算表當資料庫','LockService 防超收','指令碼屬性存密碼','fetch 與 CORS','JSON API 與錯誤代碼','四種做法比較'],
+        goal: '能說出 GitHub Pages、Apps Script 網頁應用程式、Google 試算表各自的角色，依序講出一筆報名從送出到拿到查詢碼的步驟，並說明 LockService、指令碼屬性、不設 Content-Type 的 fetch、JSON API 各自解決什麼問題，以及這套做法和 localStorage、Firebase、Cloudflare D1 的取捨。',
+        langs: '中文／英文配音（女聲）・中英、中越、中日字幕',
+        chapters: [[0,'一封報名信的旅程'],[35,'架構總覽：三個部分'],[82,'一筆報名的完整流程'],[142,'查詢、取消與後台'],[184,'Apps Script 的起源'],[225,'Apps Script 能做什麼'],[265,'網頁應用程式怎麼運作'],[334,'免費帳號的額度'],[370,'兩張表、一列一筆'],[410,'它不是真正的資料庫'],[454,'沒有鎖的時候'],[494,'LockService：叫號機'],[543,'密碼要放在哪裡'],[590,'跨網域：瀏覽器的海關'],[648,'api.js 裡的 fetch'],[694,'一個網址、六個動作'],[754,'GitHub Pages 與兩個版本號'],[795,'四種做法比一比'],[861,'天花板與下一步'],[906,'回顧']]
+      },
+      {
+        id: 'signup-hw-demo', url: 'https://claude.ai/artifact/4AYGLjHzwMxrzZ7U9osv2J', icon: 'form', kind: '教學動畫', title: 'Apps Script 報名系統作業操作示範', subtitle: '以「畢業典禮觀禮登記」一步一步做完', duration: 702,
+        feature: true, topics: ['座位制規則','建立試算表','貼上 Code.gs','指令碼屬性設密碼','兩次授權','部署網頁應用程式','整筆候補與遞補','電話前導 0 的坑','建立新版本','GitHub Pages 上線'],
+        goal: '能照作業頁 A–E 段，從空白試算表、貼上 Code.gs、設定後台密碼、完成兩次授權並部署成網頁應用程式，用前端測試正取、候補與遞補，發現問題後回報 Codex、用「建立新版本」更新，最後開放試算表檢視、推上 GitHub Pages 並繳交。',
+        langs: '中文／英文配音（男聲）・中英、中越、中日字幕・實際操作截圖',
+        chapters: [[0,'第 25 題：畢業典禮觀禮登記'],[25,'三個部分'],[58,'第 25 題的規則：座位制'],[95,'A-1 資料夾與 Codex'],[118,'A-2 建立試算表'],[137,'B-1 提示詞 ①：後端程式'],[174,'B-2 打開 Apps Script'],[186,'B-3 貼上程式並存檔'],[209,'B-4 設定後台密碼'],[234,'B-5 執行 setup 與第一次授權'],[270,'B-6 部署成網頁應用程式'],[297,'B-7 第二次授權與網址'],[323,'B-8 先測一次'],[343,'C-1 提示詞 ②：前端'],[373,'C-2 第一筆登記'],[402,'C-3 本題規則：最多 2 位'],[423,'C-4 座位不夠：整筆候補'],[456,'C-5 對照試算表，發現問題'],[484,'E-1 回報給 Codex'],[506,'E-2 部署新版本'],[543,'C-6 查詢、取消與遞補'],[571,'C-7 後台與資料核對'],[597,'D-1 開放檢視試算表'],[619,'D-2 推上 GitHub Pages'],[642,'D-3 最後檢查：關閉登記'],[662,'三個坑與繳交']]
+      },      {
         id: 'blender-three-cases', repo: 'blender-three-cases-record', icon: 'blocks', kind: '實作紀錄', title: 'Blender 三案例實作紀錄', subtitle: '馬克杯、西洋棋主教、漢堡', duration: 423,
         goal: '看完能說出三個案例各自用哪一種檢查（看圖、讀尺寸、包圍盒）發現問題、如何修正，並正確解讀回合耗時的定義。',
         langs: '中文配音・English・中英／中越字幕',
@@ -827,6 +840,12 @@ const PARTS = [
           url: 'https://claude.ai/artifact/HwKXGMByfkxvK9JQNZg2PS', btnText: '查看作業',
           desc: '每人分到一種計分方式不同的比賽（28 題，例如桌球單打、3×3 籃球、跆拳道、保齡球）。先用 Codex 做出計分規則與測試頁，再接上 Firebase Realtime Database 與 Authentication：計分員登入才能寫入，觀眾不用登入、不用重新整理就看到即時比分；4 隊單循環加決賽、2 個場地、七個觀眾分頁。部署到 GitHub Pages，繳交觀眾頁與計分台兩個網址。免費方案、GPT-6 Luna、Firebase Spark 免費方案即可。頁面可切換中文、English、Tiếng Việt、日本語。',
           links: [['操作示範動畫', 'https://claude.ai/artifact/BKjsBByQbep5p1KRDKPoj2'], ['範例：桌球單打賽', 'https://appjust.github.io/table-tennis-livescore/'], ['範例：電競三戰兩勝賽', 'https://appjust.github.io/esports-bo3/']]
+        },
+        {
+          id: 'signup-hw', icon: 'form', title: '(作業)Codex × Apps Script 活動報名系統', subtitle: '名額、候補、遞補都由後端決定', type: '作業說明頁', note: 'Claude Artifact',
+          url: 'https://claude.ai/artifact/CuaVRMD7dQGaeHwgBg1BPu', btnText: '查看作業',
+          desc: '每人分到一個不同的活動（28 題，例如羽球冬令營、研討會、畢業典禮觀禮、校園歌唱比賽），各有專屬欄位與特殊規則。用 Codex 寫 Apps Script 後端，把 Google 試算表當資料庫：LockService 防止超收、額滿自動候補、取消後依序遞補、後台密碼放在指令碼屬性；前端部署到 GitHub Pages，繳交署名網址與試算表檢視連結。免費方案、GPT-6 Luna、個人 Gmail 即可。頁面可切換中文、English、Tiếng Việt、日本語。',
+          links: [['架構與技術講解動畫', 'https://claude.ai/artifact/CFrXrLVscCb4e5Abo7dgKK'], ['操作示範動畫（第 25 題）', 'https://claude.ai/artifact/4AYGLjHzwMxrzZ7U9osv2J'], ['範例：畢業典禮觀禮登記', 'https://appjust.github.io/graduation-seats/'], ['範例：校園歌唱比賽', 'https://appjust.github.io/singing-contest/']]
         }
       ]
     } },
@@ -931,7 +950,7 @@ const PARTS = [
 
 const CHECKS = ['免安裝，直接觀看', '中文／English 配音', '中英・中越雙語字幕', '手機、平板、電腦皆可'];
 
-const TOOLS = [['OpenAI Codex',220],['Claude Code',12],['GPT-6 Astra',32],['Opus 5.5',12],['AGENTS.md',190],['Skills',190],['MCP',32],['Computer use',190],['規劃模式',190],['Worktrees',220],['Blender',32],['Godot',12],['Cloudflare',32],['Firebase',32],['ElevenLabs',220],['MQTT',12],['REA 逆向工程',258],['開放資料',258],['RAG',258],['Prompt Engineering',258],['Context Engineering',258]];
+const TOOLS = [['OpenAI Codex',220],['Claude Code',12],['GPT-6 Astra',32],['Opus 5.5',12],['AGENTS.md',190],['Skills',190],['MCP',32],['Computer use',190],['規劃模式',190],['Worktrees',220],['Blender',32],['Godot',12],['Cloudflare',32],['Firebase',32],['Apps Script',220],['ElevenLabs',220],['MQTT',12],['REA 逆向工程',258],['開放資料',258],['RAG',258],['Prompt Engineering',258],['Context Engineering',258]];
 
 // ids：這張能力卡提到的單元；自訂目錄只在這些單元都有收錄時才顯示該卡
 const LEARN = [
@@ -963,6 +982,7 @@ const IC = {
   task: '<rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V2.8h6V4M8.5 10.5l1.6 1.6 3-3M8.5 16h7"/>',
   cart: '<path d="M2.5 4h2.6l2.2 10.2a1.4 1.4 0 0 0 1.4 1.1h8.6a1.4 1.4 0 0 0 1.4-1.1L20.5 7.5H6"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/>',
   cloud: '<path d="M7 18.5h10.2a4.3 4.3 0 0 0 .6-8.6 6 6 0 0 0-11.5 1.6A3.6 3.6 0 0 0 7 18.5Z"/>',
+  form: '<path d="M9 4h6v3H9zM7 5.5H5.5V20h13V5.5H17M8.5 11h7M8.5 14.5h7M8.5 18h4"/>',
   score: '<rect x="2.5" y="6.5" width="19" height="12" rx="2.5"/><path d="M6.5 10.5h2.5v4H6.5zM15 10.5h2.5v4H15z"/><circle cx="12" cy="11" r=".7"/><circle cx="12" cy="14" r=".7"/><path d="M8.5 6.5 7 3.5M15.5 6.5 17 3.5"/>',
   essay: '<path d="M14 3H6.5A2.5 2.5 0 0 0 4 5.5v13A2.5 2.5 0 0 0 6.5 21h11a2.5 2.5 0 0 0 2.5-2.5V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/>',
   game: '<rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><circle cx="15.5" cy="11.2" r=".9"/><circle cx="18" cy="13.8" r=".9"/>',
