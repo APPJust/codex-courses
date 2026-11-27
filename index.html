@@ -704,7 +704,7 @@ const PARTS = [
       }
     ] },
   { key: 'p4', no: 4, hue: 32, title: 'Codex 實作案例', en: 'Case Studies',
-    desc: '從 MCP 操控 Blender、用 Godot 做遊戲、拆解訂餐系統的 Cloudflare 架構、串接 ElevenLabs 讓程式配音、用 Firebase 做即時計分系統、用 Apps Script 和試算表做報名系統、三個建模案例到批改作業的完整紀錄，再看以 Codex 完成的上線作品。',
+    desc: '從 MCP 操控 Blender、用 Godot 做遊戲、拆解訂餐系統的 Cloudflare 架構、串接 ElevenLabs 讓程式配音、用 Firebase 做即時計分系統、用 Apps Script 和試算表做報名系統、用 WebRTC 做雙人連線棋盤遊戲、三個建模案例到批改作業的完整紀錄，再看以 Codex 完成的上線作品。',
     items: [
       {
         id: 'codex-blender', repo: 'codex-blender', icon: 'cube', kind: '教學動畫', title: 'Codex × Blender', subtitle: '用一句話操控 3D 軟體', duration: 420,
@@ -753,6 +753,20 @@ const PARTS = [
         goal: '能照作業頁 A–E 段，從空白試算表、貼上 Code.gs、設定後台密碼、完成兩次授權並部署成網頁應用程式，用前端測試正取、候補與遞補，發現問題後回報 Codex、用「建立新版本」更新，最後開放試算表檢視、推上 GitHub Pages 並繳交。',
         langs: '中文／英文配音（男聲）・中英、中越、中日字幕・實際操作截圖',
         chapters: [[0,'第 25 題：畢業典禮觀禮登記'],[25,'三個部分'],[58,'第 25 題的規則：座位制'],[95,'A-1 資料夾與 Codex'],[118,'A-2 建立試算表'],[137,'B-1 提示詞 ①：後端程式'],[174,'B-2 打開 Apps Script'],[186,'B-3 貼上程式並存檔'],[209,'B-4 設定後台密碼'],[234,'B-5 執行 setup 與第一次授權'],[270,'B-6 部署成網頁應用程式'],[297,'B-7 第二次授權與網址'],[323,'B-8 先測一次'],[343,'C-1 提示詞 ②：前端'],[373,'C-2 第一筆登記'],[402,'C-3 本題規則：最多 2 位'],[423,'C-4 座位不夠：整筆候補'],[456,'C-5 對照試算表，發現問題'],[484,'E-1 回報給 Codex'],[506,'E-2 部署新版本'],[543,'C-6 查詢、取消與遞補'],[571,'C-7 後台與資料核對'],[597,'D-1 開放檢視試算表'],[619,'D-2 推上 GitHub Pages'],[642,'D-3 最後檢查：關閉登記'],[662,'三個坑與繳交']]
+      },
+      {
+        id: 'webrtc-arch', url: 'https://claude.ai/artifact/Y1Qg1A1nYnSxzZmPoX6sYd', icon: 'p2p', kind: '教學動畫', title: '雙人連線棋盤遊戲的架構與技術', subtitle: '霧裡的兩艘船：WebRTC × PeerJS', duration: 1246,
+        feature: true, topics: ['三個角色與檔案分工','開房、加入、一回合的流程','WebRTC 起源與標準化','資料通道與協定堆疊','信令與 PeerJS 伺服器','NAT、STUN、TURN、ICE','開房方當裁判','JSON 訊息格式','心跳與斷線偵測','隱藏資訊與 SHA-256'],
+        goal: '能說出 PeerJS 伺服器、開房方、加入方各自的角色，依序講出開房、加入、一回合到再來一局的訊息流程，並說明信令、NAT 與 STUN／TURN、開房方當裁判、心跳、SHA-256 承諾各自解決什麼問題，以及 WebRTC 和 WebSocket、Firebase 的取捨。',
+        langs: '中文／英文配音（女聲）・中英、中越、中日字幕',
+        chapters: [[0,'霧裡的兩艘船'],[30,'本片地圖'],[68,'起源：WebRTC'],[118,'起源：PeerJS'],[148,'架構總覽：三個角色'],[186,'檔案分工'],[232,'流程一：開房'],[271,'流程二：加入與配對'],[309,'流程三：一回合'],[350,'流程四：結束與離開'],[382,'資料通道 DataChannel'],[434,'協定堆疊：三層包裝'],[473,'信令：為什麼還需要伺服器'],[515,'PeerJS ID 與伺服器斷線'],[555,'NAT：為什麼連不進來'],[591,'STUN：從外面看我在哪'],[628,'TURN：找人轉送'],[669,'ICE：每一條路都試一遍'],[718,'開房方當裁判'],[768,'連隨機也歸裁判'],[798,'JSON 訊息格式'],[859,'game.js 純函式'],[907,'心跳與斷線偵測'],[953,'隱藏資訊：祕密不能傳過去'],[995,'SHA-256 承諾與驗證'],[1044,'其他技術簡介'],[1088,'三種連線做法比一比'],[1140,'展望'],[1200,'回顧']]
+      },
+      {
+        id: 'webrtc-hw-demo', url: 'https://claude.ai/artifact/Jz2D5jKCa2fWxZ5YUmLhVn', icon: 'p2p', kind: '教學動畫', title: 'WebRTC 連線棋盤遊戲作業操作示範', subtitle: '以「蛇梯棋」一步一步做完', duration: 700,
+        feature: true, topics: ['骰子只有裁判擲','提示詞 ① 單機版','同一台練習','驗收梯子、蛇、倒退','提示詞 ② 加上連線','兩個視窗開房與加入','move 與 state 訊息','再來一局','斷線偵測','提示詞 ③ 部署'],
+        goal: '能照作業頁 A–E 段，從貼上提示詞、驗收單機版規則、加上 PeerJS 連線，到用兩個視窗開房與加入、在主控台核對 move 與 state、測試再來一局與斷線，最後部署到 GitHub Pages 並繳交。',
+        langs: '中文／英文配音（男聲）・中英、中越、中日字幕・實際操作截圖',
+        chapters: [[0,'第 25 題：蛇梯棋'],[25,'這份作業做什麼'],[58,'骰子只有裁判擲'],[103,'A-1 找到題目'],[139,'A-2 資料夾與 Codex'],[163,'B-1 提示詞 ①：單機版'],[194,'B-2 Codex 寫出四個檔案'],[228,'B-3 本機預覽：同一台練習'],[259,'B-4 驗收：6 點、梯子、蛇'],[300,'B-5 驗收：超過 100 要倒退'],[336,'B-6 手機也要能看'],[352,'C-1 提示詞 ②：加上連線'],[380,'D-1 開房'],[410,'D-2 加入'],[441,'D-3 驗收：不是你的回合'],[467,'D-4 骰子停在裁判給的點數'],[502,'D-5 兩邊畫面一致'],[529,'D-6 測試小技巧：直接測終點'],[559,'D-7 再來一局'],[583,'D-8 斷線偵測'],[613,'E-1 提示詞 ③：README 與部署'],[642,'E-2 真的連一次'],[661,'三個重點與繳交']]
       },      {
         id: 'blender-three-cases', repo: 'blender-three-cases-record', icon: 'blocks', kind: '實作紀錄', title: 'Blender 三案例實作紀錄', subtitle: '馬克杯、西洋棋主教、漢堡', duration: 423,
         goal: '看完能說出三個案例各自用哪一種檢查（看圖、讀尺寸、包圍盒）發現問題、如何修正，並正確解讀回合耗時的定義。',
@@ -846,6 +860,12 @@ const PARTS = [
           url: 'https://claude.ai/artifact/CuaVRMD7dQGaeHwgBg1BPu', btnText: '查看作業',
           desc: '每人分到一個不同的活動（28 題，例如羽球冬令營、研討會、畢業典禮觀禮、校園歌唱比賽），各有專屬欄位與特殊規則。用 Codex 寫 Apps Script 後端，把 Google 試算表當資料庫：LockService 防止超收、額滿自動候補、取消後依序遞補、後台密碼放在指令碼屬性；前端部署到 GitHub Pages，繳交署名網址與試算表檢視連結。免費方案、GPT-6 Luna、個人 Gmail 即可。頁面可切換中文、English、Tiếng Việt、日本語。',
           links: [['架構與技術講解動畫', 'https://claude.ai/artifact/CFrXrLVscCb4e5Abo7dgKK'], ['操作示範動畫（第 25 題）', 'https://claude.ai/artifact/4AYGLjHzwMxrzZ7U9osv2J'], ['範例：畢業典禮觀禮登記', 'https://appjust.github.io/graduation-seats/'], ['範例：校園歌唱比賽', 'https://appjust.github.io/singing-contest/']]
+        },
+        {
+          id: 'webrtc-hw', icon: 'p2p', title: '(作業)Codex × WebRTC 雙人連線棋盤遊戲', subtitle: '開房的一方當裁判，兩台瀏覽器直接對戰', type: '作業說明頁', note: 'Claude Artifact',
+          url: 'https://claude.ai/artifact/HBRzRNTAtLm4sYGDTXHEzM', btnText: '查看作業',
+          desc: '每人分到一種不同的棋盤遊戲（28 題，例如五子棋、黑白棋、海戰棋、暗棋、蛇梯棋）。先用 Codex 做出單機版把規則做對，再用 PeerJS（WebRTC）加上連線：開房方執行規則當裁判，加入方每一步都先送給裁判檢查；加上心跳與離線提示、雙方都按才開始的再來一局。在同一台電腦開兩個視窗對戰測試，部署到 GitHub Pages，繳交署名網址。免費方案、GPT-6 Luna 即可。頁面可切換中文、English、Tiếng Việt、日本語。',
+          links: [['架構與技術講解動畫', 'https://claude.ai/artifact/Y1Qg1A1nYnSxzZmPoX6sYd'], ['操作示範動畫（第 25 題）', 'https://claude.ai/artifact/Jz2D5jKCa2fWxZ5YUmLhVn'], ['範例：蛇梯棋', 'https://appjust.github.io/snakes-and-ladders/'], ['範例：夾吃五子棋', 'https://appjust.github.io/ninuki-renju/']]
         }
       ]
     } },
@@ -950,7 +970,7 @@ const PARTS = [
 
 const CHECKS = ['免安裝，直接觀看', '中文／English 配音', '中英・中越雙語字幕', '手機、平板、電腦皆可'];
 
-const TOOLS = [['OpenAI Codex',220],['Claude Code',12],['GPT-6 Astra',32],['Opus 5.5',12],['AGENTS.md',190],['Skills',190],['MCP',32],['Computer use',190],['規劃模式',190],['Worktrees',220],['Blender',32],['Godot',12],['Cloudflare',32],['Firebase',32],['Apps Script',220],['ElevenLabs',220],['MQTT',12],['REA 逆向工程',258],['開放資料',258],['RAG',258],['Prompt Engineering',258],['Context Engineering',258]];
+const TOOLS = [['OpenAI Codex',220],['Claude Code',12],['GPT-6 Astra',32],['Opus 5.5',12],['AGENTS.md',190],['Skills',190],['MCP',32],['Computer use',190],['規劃模式',190],['Worktrees',220],['Blender',32],['Godot',12],['Cloudflare',32],['Firebase',32],['Apps Script',220],['WebRTC',190],['ElevenLabs',220],['MQTT',12],['REA 逆向工程',258],['開放資料',258],['RAG',258],['Prompt Engineering',258],['Context Engineering',258]];
 
 // ids：這張能力卡提到的單元；自訂目錄只在這些單元都有收錄時才顯示該卡
 const LEARN = [
@@ -983,6 +1003,7 @@ const IC = {
   cart: '<path d="M2.5 4h2.6l2.2 10.2a1.4 1.4 0 0 0 1.4 1.1h8.6a1.4 1.4 0 0 0 1.4-1.1L20.5 7.5H6"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/>',
   cloud: '<path d="M7 18.5h10.2a4.3 4.3 0 0 0 .6-8.6 6 6 0 0 0-11.5 1.6A3.6 3.6 0 0 0 7 18.5Z"/>',
   form: '<path d="M9 4h6v3H9zM7 5.5H5.5V20h13V5.5H17M8.5 11h7M8.5 14.5h7M8.5 18h4"/>',
+  p2p: '<rect x="2.5" y="10" width="7" height="9" rx="1.6"/><rect x="14.5" y="10" width="7" height="9" rx="1.6"/><path d="M9.5 14.5h5"/><circle cx="12" cy="4.5" r="1.8"/><path d="m10.6 5.8-3.6 4M13.4 5.8l3.6 4" stroke-dasharray="1.6 1.8"/>',
   score: '<rect x="2.5" y="6.5" width="19" height="12" rx="2.5"/><path d="M6.5 10.5h2.5v4H6.5zM15 10.5h2.5v4H15z"/><circle cx="12" cy="11" r=".7"/><circle cx="12" cy="14" r=".7"/><path d="M8.5 6.5 7 3.5M15.5 6.5 17 3.5"/>',
   essay: '<path d="M14 3H6.5A2.5 2.5 0 0 0 4 5.5v13A2.5 2.5 0 0 0 6.5 21h11a2.5 2.5 0 0 0 2.5-2.5V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/>',
   game: '<rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><circle cx="15.5" cy="11.2" r=".9"/><circle cx="18" cy="13.8" r=".9"/>',
